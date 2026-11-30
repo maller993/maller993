@@ -10,7 +10,7 @@
 
 Buenos Aires, Argentina
 
-[LinkedIn](TU_LINKEDIN) · [GitHub](https://github.com/maller993)
+[LinkedIn](https://www.linkedin.com/in/maria-aller/) · [GitHub](https://github.com/maller993)
 
 </div>
 
@@ -63,6 +63,16 @@ End-to-end automation of an authentication flow.
 - Playwright + TypeScript
 
 [VIEW PROJECT](https://github.com/maller993/playwright-2fa-e2e)
+
+### 03. Maestro Auxio E2E
+Android end-to-end automation on an open-source music player.
+
+* Independent flows with clean app state
+* Behavior-based assertions (enabled/disabled states)
+* Reproducible audio fixtures
+* Maestro + Android emulator
+
+[VIEW PROJECT](https://github.com/maller993/maestro-auxio-e2e)
 
 ---
 
